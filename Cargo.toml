@@ -1,0 +1,9 @@
+[package]
+name = "DSA_RUST"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+comfy-table = { version = "7.1", features = ["custom_styling"] }
+owo-colors = { version = "4.1", features = ["supports-colors"] }
+similar = { version = "2.6", features = ["inline"] }
