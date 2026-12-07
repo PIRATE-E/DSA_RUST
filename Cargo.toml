@@ -4,6 +4,125 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+# Rich-equivalent Auto-Wrapping UTF-8 Tables & Bordered Panels
 comfy-table = { version = "7.1", features = ["custom_styling"] }
+# Ergonomic Inline ANSI/TrueColor Styling (.bold().cyan(), .bright_red(), etc.)
 owo-colors = { version = "4.1", features = ["supports-colors"] }
+# Inline Token & Line Diffing for Expected vs. Observed Diagnostic Panels
 similar = { version = "2.6", features = ["inline"] }
+
+[[bin]]
+name = "01_scratch_heap"
+path = "06_heaps/code/heap_fundamentals/01_scratch_heap.rs"
+
+[[bin]]
+name = "02_lc1046_last_stone_weight"
+path = "06_heaps/code/heap_fundamentals/02_lc1046_last_stone_weight.rs"
+
+[[bin]]
+name = "03_lc2406_min_groups"
+path = "06_heaps/code/heap_fundamentals/03_lc2406_min_groups.rs"
+
+[[bin]]
+name = "04_lc621_task_scheduler"
+path = "06_heaps/code/heap_fundamentals/04_lc621_task_scheduler.rs"
+
+[[bin]]
+name = "05_lc215_kth_largest"
+path = "06_heaps/code/top_k/01_lc215_kth_largest.rs"
+
+[[bin]]
+name = "06_lc347_top_k_frequent"
+path = "06_heaps/code/top_k/02_lc347_top_k_frequent.rs"
+
+[[bin]]
+name = "07_lc973_k_closest_points"
+path = "06_heaps/code/top_k/03_lc973_k_closest_points.rs"
+
+[[bin]]
+name = "08_lc692_top_k_frequent_words"
+path = "06_heaps/code/top_k/04_lc692_top_k_frequent_words.rs"
+
+[[bin]]
+name = "09_lc295_find_median_from_data_stream"
+path = "06_heaps/code/two_heaps/01_lc295_find_median_from_data_stream.rs"
+
+[[bin]]
+name = "10_lc502_ipo"
+path = "06_heaps/code/two_heaps/02_lc502_ipo.rs"
+
+[[bin]]
+name = "11_lc480_sliding_window_median"
+path = "06_heaps/code/two_heaps/03_lc480_sliding_window_median.rs"
+
+[[bin]]
+name = "12_lc23_merge_k_sorted_lists"
+path = "06_heaps/code/k_way_merge/01_lc23_merge_k_sorted_lists.rs"
+
+[[bin]]
+name = "01_lc1971_find_if_path_exists"
+path = "07_graphs/code/graph_traversal/01_lc1971_find_if_path_exists.rs"
+
+[[bin]]
+name = "02_lc200_number_of_islands"
+path = "07_graphs/code/graph_traversal/02_lc200_number_of_islands.rs"
+
+[[bin]]
+name = "03_lc994_rotting_oranges"
+path = "07_graphs/code/graph_traversal/03_lc994_rotting_oranges.rs"
+
+[[bin]]
+name = "04_lc1091_shortest_path_in_binary_matrix"
+path = "07_graphs/code/graph_traversal/04_lc1091_shortest_path_in_binary_matrix.rs"
+
+[[bin]]
+name = "05_lc127_word_ladder"
+path = "07_graphs/code/graph_traversal/05_lc127_word_ladder.rs"
+
+
+[[bin]]
+name = "01_lc207_course_schedule"
+path = "07_graphs/code/topological_sort/01_lc207_course_schedule.rs"
+
+[[bin]]
+name = "02_lc210_course_schedule_ii"
+path = "07_graphs/code/topological_sort/02_lc210_course_schedule_ii.rs"
+
+[[bin]]
+name = "03_lc802_find_eventual_safe_states"
+path = "07_graphs/code/topological_sort/03_lc802_find_eventual_safe_states.rs"
+
+[[bin]]
+name = "04_lc310_minimum_height_trees"
+path = "07_graphs/code/topological_sort/04_lc310_minimum_height_trees.rs"
+
+[[bin]]
+name = "01_scratch_dsu"
+path = "07_graphs/code/union_find/01_scratch_dsu.rs"
+
+[[bin]]
+name = "02_lc547_number_of_provinces"
+path = "07_graphs/code/union_find/02_lc547_number_of_provinces.rs"
+
+[[bin]]
+name = "03_lc684_redundant_connection"
+path = "07_graphs/code/union_find/03_lc684_redundant_connection.rs"
+
+[[bin]]
+name = "01_lc743_network_delay_time"
+path = "07_graphs/code/shortest_path/01_lc743_network_delay_time.rs"
+
+[[bin]]
+name = "02_lc787_cheapest_flights_within_k_stops"
+path = "07_graphs/code/shortest_path/02_lc787_cheapest_flights_within_k_stops.rs"
+
+[[bin]]
+name = "01_lc1584_min_cost_connect_points"
+path = "07_graphs/code/mst_advanced/01_lc1584_min_cost_connect_points.rs"
+
+
+
+
+
+
+
